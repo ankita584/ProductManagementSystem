@@ -1,0 +1,68 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductAPI", "ProductAPI\ProductAPI.csproj", "{1B289F00-DD61-41BF-8594-9EFB87CC5671}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductAPI.Application", "ProductAPI.Application\ProductAPI.Application.csproj", "{8DD7589A-2A59-4C6D-BD8B-E312E942F04E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductAPI.Domain", "ProductAPI.Domain\ProductAPI.Domain.csproj", "{CF494E13-6EF3-4714-8F95-B4F4BC32DE39}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductAPI.Infrastructure", "ProductAPI.Infrastructure\ProductAPI.Infrastructure.csproj", "{F7AD5B07-6700-4991-B304-DF2D32210B4B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductAPI.API.Tests", "ProductAPI.Tests\ProductAPI.API.Tests.csproj", "{80DC4B9C-0EF3-4485-8011-7131C5EE4587}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductAPI.Application.Tests", "ProductAPI.Application.Tests\ProductAPI.Application.Tests.csproj", "{57FEF541-382E-473D-BC41-2FBF0E8C8A33}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductAPI.Infrastructure.Tests", "ProductAPI.Infrastructure.Tests\ProductAPI.Infrastructure.Tests.csproj", "{413CD1EB-C5BA-4F7A-8AAF-2084C78EA9D1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+		docker-compose.yml = docker-compose.yml
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1B289F00-DD61-41BF-8594-9EFB87CC5671}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B289F00-DD61-41BF-8594-9EFB87CC5671}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B289F00-DD61-41BF-8594-9EFB87CC5671}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B289F00-DD61-41BF-8594-9EFB87CC5671}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8DD7589A-2A59-4C6D-BD8B-E312E942F04E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DD7589A-2A59-4C6D-BD8B-E312E942F04E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DD7589A-2A59-4C6D-BD8B-E312E942F04E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DD7589A-2A59-4C6D-BD8B-E312E942F04E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF494E13-6EF3-4714-8F95-B4F4BC32DE39}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF494E13-6EF3-4714-8F95-B4F4BC32DE39}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF494E13-6EF3-4714-8F95-B4F4BC32DE39}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF494E13-6EF3-4714-8F95-B4F4BC32DE39}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7AD5B07-6700-4991-B304-DF2D32210B4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7AD5B07-6700-4991-B304-DF2D32210B4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7AD5B07-6700-4991-B304-DF2D32210B4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7AD5B07-6700-4991-B304-DF2D32210B4B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{80DC4B9C-0EF3-4485-8011-7131C5EE4587}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{80DC4B9C-0EF3-4485-8011-7131C5EE4587}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{80DC4B9C-0EF3-4485-8011-7131C5EE4587}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{80DC4B9C-0EF3-4485-8011-7131C5EE4587}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57FEF541-382E-473D-BC41-2FBF0E8C8A33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57FEF541-382E-473D-BC41-2FBF0E8C8A33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57FEF541-382E-473D-BC41-2FBF0E8C8A33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57FEF541-382E-473D-BC41-2FBF0E8C8A33}.Release|Any CPU.Build.0 = Release|Any CPU
+		{413CD1EB-C5BA-4F7A-8AAF-2084C78EA9D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{413CD1EB-C5BA-4F7A-8AAF-2084C78EA9D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{413CD1EB-C5BA-4F7A-8AAF-2084C78EA9D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{413CD1EB-C5BA-4F7A-8AAF-2084C78EA9D1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AE3C8E15-1993-4759-8602-5627DD98BC70}
+	EndGlobalSection
+EndGlobal
