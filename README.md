@@ -107,6 +107,12 @@ ProductManagementSystem
 
 JWT Authentication has been implemented.
 
+### Demo Credentials
+
+Username: admin
+
+Password: admin123
+
 ### Login Endpoint
 
 ```http
